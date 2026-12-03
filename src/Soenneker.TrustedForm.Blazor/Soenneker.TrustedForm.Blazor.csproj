@@ -54,6 +54,6 @@
         <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.166" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.118" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.119" PrivateAssets="all" />
     </ItemGroup>
 </Project>
