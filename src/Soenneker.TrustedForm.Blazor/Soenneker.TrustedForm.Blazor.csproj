@@ -51,7 +51,7 @@
         <PackageReference Include="Soenneker.Blazor.Extensions.EventCallback" Version="11.0.481" />
         <PackageReference Include="Soenneker.Blazor.Utils.ResourceLoader" Version="11.0.1933" />
         <PackageReference Include="Soenneker.Dtos.ProblemDetails" Version="11.0.493" />
-        <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.172" />
+        <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.174" />
     </ItemGroup>
     <ItemGroup>
         <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.139" PrivateAssets="all" />
