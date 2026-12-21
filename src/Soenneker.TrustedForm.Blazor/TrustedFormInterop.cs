@@ -98,20 +98,8 @@ public sealed class TrustedFormInterop : ITrustedFormInterop
         }
     }
 
-    public async ValueTask StartIfNotRunning(CancellationToken cancellationToken = default)
-    {
-        if (_isRecording)
-            return;
-
-        CancellationToken linked = _cancellationScope.CancellationToken.Link(cancellationToken, out CancellationTokenSource? source);
-
-        using (source)
-        {
-            IJSObjectReference module = await _moduleImportUtil.GetContentModuleReference(_modulePath, linked);
-            await module.InvokeVoidAsync("start", linked);
-            _isRecording = true;
-        }
-    }
+    public ValueTask StartIfNotRunning(CancellationToken cancellationToken = default) =>
+        _isRecording ? ValueTask.CompletedTask : Start(cancellationToken);
 
     public bool IsRecording()
     {
